@@ -2,6 +2,10 @@
 <p align="center"><strong>学校与政企食材配送 · 从一张手写单到最后一次签收</strong></p>
 
 <p align="center">
+  <a href="https://miloquinn.github.io/yongrun-zhipei/demo.mp4"><img src="docs/images/watch-demo.svg" width="720" alt="点击播放三分钟实操演示 · 1080p · 中文解说与字幕"></a>
+</p>
+
+<p align="center">
   <img src="docs/badges/react.svg" alt="React 19.3">
   <img src="docs/badges/typescript.svg" alt="TypeScript 5.7">
   <img src="docs/badges/vite.svg" alt="Vite 6.4">

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 86" width="720" height="86" role="img" aria-label="播放三分钟实操演示，1080p，中文解说与字幕">
+  <defs>
+    <linearGradient id="blue" x2="1" y2=".3">
+      <stop stop-color="#103EAD"/><stop offset="1" stop-color="#1467DE"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="86" rx="14" fill="url(#blue)"/>
+  <circle cx="45" cy="43" r="25" fill="white"/>
+  <path d="M39 31 L57 43 L39 55 Z" fill="#1454C9"/>
+  <g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" fill="white">
+    <text x="88" y="52" font-size="26" font-weight="bold">播放实操演示</text>
+    <text x="265" y="51" font-size="21" fill="#E5F3FF">03:00　·　1080p　·　中文解说与字幕</text>
+  </g>
+  <path d="M678 34l9 9-9 9" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>
