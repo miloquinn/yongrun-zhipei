@@ -1,0 +1,13 @@
+const assert = require('node:assert/strict');
+const {reviewGroup} = require('./frontend/src/utils/workflow.ts');
+const order = {id:'A', status:'待审核', version:2, lines:[{}]};
+const group = (check, o=order) => reviewGroup(o, {A:{version:2, general:[], lines:[], ...check}});
+assert.equal(group({}), '可确认');
+assert.equal(group({version:1}), '核对中');
+assert.equal(group({priceReview:'snapshot', lines:[{level:'block'}]}), '集中核价');
+assert.equal(group({lines:[{level:'block'}]}), '单独处理');
+assert.equal(group({lines:[{level:'warn',text:'字迹存疑'}]}), '单独处理');
+assert.equal(group({warn:'缺原表凭据'}), '单独处理');
+assert.equal(group({}, {...order,lines:[{doubt:'单位不明'}]}), '单独处理');
+assert.equal(group({}, {...order,status:'已确认'}), '已确认');
+console.log('review routing checks passed');

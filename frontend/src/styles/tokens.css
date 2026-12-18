@@ -1,0 +1,93 @@
+:root {
+  --panel-inset: 20px;
+  --dialog-inset: 24px;
+
+  /* Neutral Canvas & Surfaces */
+  --bg: #f6f7fb;
+  --bg-subtle: #eef1f7;
+  --side: #ffffff;
+  --surface: #ffffff;
+  --panel: #f8fafc;
+  --head: #f8fafc;
+  --hover: #f4f7fd;
+
+  /* Hairlines & Controls */
+  --l: rgba(15, 23, 42, 0.08);
+  --l-soft: rgba(15, 23, 42, 0.05);
+  --ctl: #d7dfeb;
+  --ctl-hover: #b6c4d9;
+
+  /* Typography */
+  --ink: #0f172a;
+  --t: #334155;
+  --s: #64748b;
+  --t-soft: #64748b;
+
+  /* Brand & Semantic Accents */
+  --g: #2563eb;
+  --gh: #1d4ed8;
+  --p: #eff6ff;
+  --ps: #f5f9ff;
+  --ok: #059669;
+  --ok-bg: #ecfdf5;
+  --am: #c25e00;
+  --a-bg: #fff7ed;
+  --r: #dc2626;
+  --danger: #dc2626;
+  --danger-bg: #fef2f2;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.03), 0 4px 12px -2px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 4px 12px -2px rgba(15, 23, 42, 0.06), 0 16px 32px -8px rgba(15, 23, 42, 0.10);
+  --shadow-lg: 0 12px 32px -6px rgba(15, 23, 42, 0.14), 0 28px 64px -16px rgba(15, 23, 42, 0.18);
+  --shadow-pri: 0 1px 2px rgba(37, 99, 235, 0.22), 0 4px 14px -2px rgba(37, 99, 235, 0.32);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-io: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 140ms;
+  --t-med: 240ms;
+
+  /* Radii & Type */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --radius-sm: 8px;
+  --radius-md: 11px;
+  --radius-lg: 15px;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font: 14px/1.55 var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  caret-color: var(--g);
+}
+
+::selection {
+  background: rgba(37, 99, 235, 0.16);
+  color: var(--ink);
+}
+
+/* Subtle SaaS Scrollbars */
+::-webkit-scrollbar { width: 7px; height: 7px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.22);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.38);
+}
+
+button, input, select, textarea { font: inherit; color: inherit; }
+h1, h2, h3, p { margin: 0; }
+a { color: inherit; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--g); outline-offset: 2px; border-radius: 6px; }

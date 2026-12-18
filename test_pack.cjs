@@ -1,0 +1,12 @@
+const assert = require('node:assert/strict');
+const {conversion} = require('./frontend/src/utils/packConversion.ts');
+const pack = (a,b,n=1) => conversion('包',a,'包',b,n).factor;
+assert.equal(pack('800.00克','400克'),2);
+assert.equal(pack('0.8kg','400g/包'),2);
+assert.equal(pack('400克','800克'),null);
+assert.equal(pack('400克','800克',2),0.5);
+assert.equal(pack('约800克','400克'),null);
+assert.equal(pack('2×400克','400克'),null);
+assert.equal(pack('800克','0克'),null);
+assert.equal(conversion('公斤','','斤','',1).factor,2);
+console.log('pack conversion OK');
