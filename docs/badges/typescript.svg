@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="25" role="img" aria-label="TypeScript 5.7">
+  <rect width="100%" height="25" rx="5" fill="#265EB5"/>
+  <path d="M5 0H90V25H5Q0 25 0 20V5Q0 0 5 0" fill="#24324B"/>
+  <g text-anchor="middle" font-family="Verdana,Arial,sans-serif" font-size="12" font-weight="600" fill="white">
+    <text x="45.0" y="17">TypeScript</text><text x="107.0" y="17">5.7</text>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="78" height="25" role="img" aria-label="Vite 6.4">
+  <rect width="100%" height="25" rx="5" fill="#7644C8"/>
+  <path d="M5 0H43V25H5Q0 25 0 20V5Q0 0 5 0" fill="#24324B"/>
+  <g text-anchor="middle" font-family="Verdana,Arial,sans-serif" font-size="12" font-weight="600" fill="white">
+    <text x="21.5" y="17">Vite</text><text x="60.5" y="17">6.4</text>
+  </g>
+</svg>
